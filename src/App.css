@@ -1,0 +1,44 @@
+/* Navbar.css */
+.navbar {
+  background-color: #001529;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.navbar-menu .ant-menu-item {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  padding: 0 30px;
+}
+
+/* Remove blue highlight for active item */
+.navbar-menu .ant-menu-item.ant-menu-item-selected {
+  background-color:rgba(157, 155, 165, 0.434) !important;
+  color: #ffffff !important;
+}
+
+.navbar-menu .ant-menu-item a {
+  color: #ffffff !important;
+  text-decoration:none;
+}
+
+.navbar-menu .ant-menu-item:hover {
+  background-color: #1f3a5f !important;
+  color: #fff !important;
+}
+
+.navbar-menu .ant-menu-item:active {
+  background-color: #0b2952 !important;
+  color: #d4d4d4 !important;
+}

@@ -1,0 +1,70 @@
+/* Home.css */
+
+.home-layout {
+    min-height: 100vh;
+    background-size: cover;
+  
+  }
+  
+  .home-content {
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .home-card {
+    text-align: center;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: rgba(147, 137, 137, 0.5);
+    backdrop-filter: blur(10px);
+    min-height: '100vh';
+    width: 100%;
+  }
+  
+  .home-title {
+    color: #001529;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-family: 'Times New Roman', Times, serif;
+  }
+  
+  .home-paragraph {
+    font-size: 16px;
+    color: #050932;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  /* Button Styling */
+  .home-button-primary {
+    background-color:#0b2952;
+    border-color:  #1a3d6e;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  }
+  
+  .home-button-primary:hover {
+    background-color: #1f4983 !important;
+    border-color:   #020f20;
+  }
+  
+  .home-button-default {
+    background-color: #ffffff;
+    border-color: #d9d9d9;
+    color: #595959;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  }
+  
+  .home-button-default:hover {
+    background-color: #f0f0f0;
+    border-color: #d9d9d9;
+  }
+  
